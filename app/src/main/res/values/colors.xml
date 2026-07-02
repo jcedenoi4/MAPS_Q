@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_options">#9E9E9E</color>
+    <color name="green_move">#4CAF50</color>
+    <color name="red_animate">#F44336</color>
+    <color name="gray_pos">#757575</color>
+</resources>
